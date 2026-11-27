@@ -1,0 +1,16 @@
+# build output
+host/dscreen
+host/tests/venc_test
+host/src/*.o
+host/proto/*.o
+android/build/
+android/dscreen.apk
+android/debug.keystore
+
+# generated wayland protocol code (make regenerates from proto/*.xml)
+host/proto/*-client.h
+host/proto/*-code.c
+
+# junk
+*.swp
+.DS_Store
